@@ -1,1 +1,1 @@
-Welcome to the qrCodeCard wiki!
+Bem vindos a Wiki do QrCodeCard.
