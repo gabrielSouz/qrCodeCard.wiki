@@ -1,5 +1,5 @@
-QrCodeCard é um APP para Android Nativo que facilita o usuário a colocar um QrCode em seu cartão de Visitas. 
-Ele é uma ferramenta que no final salva uma imagem  na pasta downloads. 
-Com esta imagem final é possivel pedir uma grafica para reimprimir o cartão já com o qrCode sobre.
+Facilita Colocar Um QRCODE no Cartão de Visitas!!
+Depois é sou IMPRIMIR!
 
-
+## Com o QRCode o cliente pode ver o SITE da empresa SEM DIGITAR endereço
+nada de WWW...... com .br .....
