@@ -1,3 +1,0 @@
-È chato ficar digitando www... .br .com .....
-Demora muito 
-### Dificulta o precioso tempo do nosso cliente
